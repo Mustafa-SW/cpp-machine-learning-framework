@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/ml/mljet/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

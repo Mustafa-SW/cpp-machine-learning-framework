@@ -1,0 +1,1 @@
+g++ -I ..\include one_hot_encoder.cpp -L..\lib -lmlcpp -o one_hot_encoder.exe
